@@ -1,0 +1,4 @@
+Daytime server on port 1313. Press Ctrl+C to stop.
+Client 127.0.0.1:49550
+Client 127.0.0.1:49556
+Client 127.0.0.1:49568

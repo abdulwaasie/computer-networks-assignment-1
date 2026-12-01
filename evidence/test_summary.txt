@@ -1,0 +1,13 @@
+01_setup PASS
+02_daytime PASS
+03_daytime2 PASS
+04_echo PASS
+05_web PASS
+06_framing PASS
+07_thread PASS
+08_select PASS
+09_threaded_web PASS
+10_chat_protocol PASS
+11_chat_clients PASS
+12_capacity PASS
+ALL INTEGRATION TESTS PASSED

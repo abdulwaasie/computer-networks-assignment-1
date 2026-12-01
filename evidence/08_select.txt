@@ -1,0 +1,11 @@
+$ build/select_server
+Select echo server listening
+Active clients: 1
+Active clients: 2
+Active clients: 1
+Active clients: 0
+Two clients connected at the same time.
+Client A sent: First client
+Client A received: First client
+Client B sent: Second client
+Client B received: Second client

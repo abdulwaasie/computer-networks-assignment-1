@@ -1,0 +1,8 @@
+$ build/web_server_threaded
+Web server: http://localhost:18080/   (files from the folder "www")
+127.0.0.1:51284 GET / -> 200
+127.0.0.1:51270 (no valid request) -> 400
+One idle connection held open.
+$ curl GET /
+HTTP 200; elapsed 0.008s
+Idle connection response: HTTP/1.0 400 Bad Request

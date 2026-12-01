@@ -1,0 +1,3 @@
+Web server: http://localhost:18080/   (files from the folder "www")
+127.0.0.1:51284 GET / -> 200
+127.0.0.1:51270 (no valid request) -> 400

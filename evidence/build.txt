@@ -1,0 +1,57 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /mnt/data/netlab/build
+[  6%] Building CXX object CMakeFiles/hello.dir/hello.cpp.o
+[  6%] Building CXX object CMakeFiles/daytime_server2.dir/daytime_server2.cpp.o
+[ 10%] Building CXX object CMakeFiles/daytime_client.dir/daytime_client.cpp.o
+[ 13%] Building CXX object CMakeFiles/daytime_server.dir/daytime_server.cpp.o
+[ 16%] Linking CXX executable daytime_client
+[ 20%] Linking CXX executable daytime_server
+[ 20%] Built target daytime_client
+[ 20%] Built target daytime_server
+[ 23%] Building CXX object CMakeFiles/daytime_client2.dir/daytime_client2.cpp.o
+[ 26%] Building CXX object CMakeFiles/echo_server.dir/echo_server.cpp.o
+[ 30%] Linking CXX executable hello
+[ 33%] Linking CXX executable daytime_server2
+[ 33%] Built target hello
+[ 36%] Building CXX object CMakeFiles/echo_client.dir/echo_client.cpp.o
+[ 40%] Linking CXX executable daytime_client2
+[ 43%] Linking CXX executable echo_server
+[ 43%] Built target daytime_server2
+[ 46%] Building CXX object CMakeFiles/web_server.dir/web_server.cpp.o
+[ 46%] Built target daytime_client2
+[ 46%] Built target echo_server
+[ 53%] Building CXX object CMakeFiles/frame_client.dir/frame_client.cpp.o
+[ 53%] Building CXX object CMakeFiles/frame_server.dir/frame_server.cpp.o
+[ 56%] Linking CXX executable echo_client
+[ 56%] Built target echo_client
+[ 60%] Building CXX object CMakeFiles/thread_server.dir/thread_server.cpp.o
+[ 63%] Linking CXX executable frame_client
+[ 66%] Linking CXX executable frame_server
+[ 66%] Built target frame_client
+[ 66%] Built target frame_server
+[ 70%] Building CXX object CMakeFiles/select_server.dir/select_server.cpp.o
+[ 73%] Building CXX object CMakeFiles/web_server_threaded.dir/web_server_threaded.cpp.o
+[ 76%] Linking CXX executable web_server
+[ 76%] Built target web_server
+[ 80%] Building CXX object CMakeFiles/chat_server.dir/chat_server.cpp.o
+[ 83%] Linking CXX executable thread_server
+[ 83%] Built target thread_server
+[ 86%] Building CXX object CMakeFiles/chat_client.dir/chat_client.cpp.o
+[ 90%] Linking CXX executable select_server
+[ 90%] Built target select_server
+[ 93%] Linking CXX executable web_server_threaded
+[ 96%] Linking CXX executable chat_server
+[ 96%] Built target web_server_threaded
+[ 96%] Built target chat_server
+[100%] Linking CXX executable chat_client
+[100%] Built target chat_client

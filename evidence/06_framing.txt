@@ -1,0 +1,10 @@
+$ build/frame_server
+Frame server on port 5001
+Got 3 bytes
+Got 3 bytes
+Got 5 bytes
+$ build/frame_client 127.0.0.1 5001 one two three
+Reply: ONE
+Reply: TWO
+Reply: THREE
+[exit 0]

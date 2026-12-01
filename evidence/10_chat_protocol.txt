@@ -1,0 +1,55 @@
+A received:
+Welcome user1! /nick NAME, /who, /quit
+user1 joined
+user2 joined
+user3 joined
+B received:
+Welcome user2! /nick NAME, /who, /quit
+user2 joined
+user3 joined
+C received:
+Welcome user3! /nick NAME, /who, /quit
+user3 joined
+A sent: '/nick Anna\n'
+B received:
+user1 is now Anna
+A received:
+user1 is now Anna
+C received:
+user1 is now Anna
+B sent: '/nick Omar\n'
+A received:
+user2 is now Omar
+B received:
+user2 is now Omar
+C received:
+user2 is now Omar
+A sent: 'Hello Omar\n'
+B received:
+Anna: Hello Omar
+C received:
+Anna: Hello Omar
+A received:
+B sent: '/who\n'
+B received:
+Users: Anna Omar user3
+B sent: '/nick Anna\n/nick bad-name\n'
+B received:
+Error: that name is in use
+Error: invalid name
+C sent: 'Hel'
+A received:
+C sent: 'lo\r\nFirst\nSecond\n'
+A received:
+user3: Hello
+user3: First
+user3: Second
+B received:
+user3: Hello
+user3: First
+user3: Second
+B sent: '/quit\n'
+A received:
+Omar left
+B received:
+Goodbye

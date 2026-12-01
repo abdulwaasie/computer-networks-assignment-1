@@ -1,0 +1,11 @@
+Web server: http://localhost:18080/   (files from the folder "www")
+127.0.0.1:55870 GET / -> 200
+127.0.0.1:55880 HEAD /about.html -> 200
+127.0.0.1:55890 GET /nothing -> 404
+127.0.0.1:55898 POST / -> 405
+127.0.0.1:55906 GET /../web_server.cpp -> 400
+127.0.0.1:55916 GET /%2e%2e/web_server.cpp -> 400
+127.0.0.1:55928 GET /style.css -> 200
+127.0.0.1:55932 GET / -> 200
+127.0.0.1:55944 (no valid request) -> 400
+127.0.0.1:55950 GET / -> 200

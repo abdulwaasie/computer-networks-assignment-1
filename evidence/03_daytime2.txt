@@ -1,0 +1,16 @@
+$ build/daytime_server2
+Daytime server on port 1313
+Client 127.0.0.1:49584
+Client 127.0.0.1:49596
+Client 127.0.0.1:49608
+$ build/daytime_client2 127.0.0.1 1313
+Tue Dec 01 06:42:24 2026
+[exit 0]
+$ build/daytime_client2 localhost 1313
+Tue Dec 01 06:42:24 2026
+[exit 0]
+$ nc -w 2 127.0.0.1 1313
+Tue Dec 01 06:42:24 2026
+$ build/daytime_client2 127.0.0.1 1313
+Error: connect: Connection refused
+[exit 1]

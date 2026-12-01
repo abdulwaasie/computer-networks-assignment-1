@@ -1,0 +1,16 @@
+$ build/daytime_server
+Daytime server on port 1313. Press Ctrl+C to stop.
+Client 127.0.0.1:49550
+Client 127.0.0.1:49556
+Client 127.0.0.1:49568
+$ build/daytime_client 127.0.0.1 1313
+Tue Dec 01 06:42:22 2026
+[exit 0]
+$ build/daytime_client localhost 1313
+Tue Dec 01 06:42:22 2026
+[exit 0]
+$ nc -w 2 127.0.0.1 1313
+Tue Dec 01 06:42:22 2026
+$ build/daytime_client 127.0.0.1 1313
+Cannot connect to 127.0.0.1:1313 (error 111)
+[exit 1]

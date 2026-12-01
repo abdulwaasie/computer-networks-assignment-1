@@ -1,0 +1,4 @@
+g++ (Debian 14.2.0-19) 14.2.0
+$ build/hello
+C++ works on Linux
+[exit 0]

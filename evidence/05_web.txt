@@ -1,0 +1,101 @@
+$ build/web_server
+Web server: http://localhost:18080/   (files from the folder "www")
+127.0.0.1:55870 GET / -> 200
+127.0.0.1:55880 HEAD /about.html -> 200
+127.0.0.1:55890 GET /nothing -> 404
+127.0.0.1:55898 POST / -> 405
+127.0.0.1:55906 GET /../web_server.cpp -> 400
+127.0.0.1:55916 GET /%2e%2e/web_server.cpp -> 400
+127.0.0.1:55928 GET /style.css -> 200
+127.0.0.1:55932 GET / -> 200
+127.0.0.1:55944 (no valid request) -> 400
+127.0.0.1:55950 GET / -> 200
+$ curl -sS -i http://127.0.0.1:18080/
+HTTP/1.0 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 315
+Connection: close
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>My C++ web server</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hello from my C++ web server</h1>
+  <p>This page comes from the folder <code>www</code>.</p>
+  <p><a href="about.html">About this server</a></p>
+</body>
+</html>
+
+$ curl -sS -I http://127.0.0.1:18080/about.html
+HTTP/1.0 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 274
+Connection: close
+
+
+$ curl -sS -i http://127.0.0.1:18080/nothing
+HTTP/1.0 404 Not Found
+Content-Type: text/html
+Content-Length: 49
+Connection: close
+
+<html><body><h1>404 Not Found</h1></body></html>
+
+$ curl -sS -i -X POST http://127.0.0.1:18080/
+HTTP/1.0 405 Method Not Allowed
+Content-Type: text/html
+Content-Length: 58
+Connection: close
+
+<html><body><h1>405 Method Not Allowed</h1></body></html>
+
+$ curl -sS -i --path-as-is http://127.0.0.1:18080/../web_server.cpp
+HTTP/1.0 400 Bad Request
+Content-Type: text/html
+Content-Length: 51
+Connection: close
+
+<html><body><h1>400 Bad Request</h1></body></html>
+
+$ curl -sS -i --path-as-is http://127.0.0.1:18080/%2e%2e/web_server.cpp
+HTTP/1.0 400 Bad Request
+Content-Type: text/html
+Content-Length: 51
+Connection: close
+
+<html><body><h1>400 Bad Request</h1></body></html>
+
+$ curl -sS -i http://127.0.0.1:18080/style.css
+HTTP/1.0 200 OK
+Content-Type: text/css
+Content-Length: 67
+Connection: close
+
+body { font-family: sans-serif; margin: 2em; }
+h1 { color: #234; }
+
+Raw TCP GET / HTTP/1.0
+HTTP/1.0 200 OK
+Content-Type: text/html; charset=utf-8
+Content-Length: 315
+Connection: close
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>My C++ web server</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Hello from my C++ web server</h1>
+  <p>This page comes from the folder <code>www</code>.</p>
+  <p><a href="about.html">About this server</a></p>
+</body>
+</html>
+
+One idle local connection: GET returned 200 after 5.01s; idle client received 400.

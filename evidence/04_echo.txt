@@ -1,0 +1,15 @@
+$ build/echo_server
+Echo server on port 5000
+Client 127.0.0.1:38110 connected
+Client disconnected
+Client 127.0.0.1:38112 connected
+Client disconnected
+$ build/echo_client 127.0.0.1 5000
+hello
+Computer Networks
+Connected. Type text. Press Ctrl+D (Linux) or Ctrl+Z then Enter (Windows) to stop.
+Echo: hello
+Echo: Computer Networks
+[exit 0]
+$ printf "netcat test\n" | nc -q 1 127.0.0.1 5000
+netcat test

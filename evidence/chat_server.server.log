@@ -1,0 +1,80 @@
+Chat server on port 6000 (60 clients, select)
+user1 joined
+user2 joined
+user3 joined
+user1 is now Anna
+user2 is now Omar
+Anna: Hello Omar
+user3: Hello
+user3: First
+user3: Second
+Omar left
+Anna left
+user3 left
+user4 joined
+user5 joined
+user4 is now Anna
+user5 is now Omar
+Anna: Hello from the C++ client
+Omar left
+Anna left
+user6 joined
+user7 joined
+user8 joined
+user9 joined
+user10 joined
+user11 joined
+user12 joined
+user13 joined
+user14 joined
+user15 joined
+user16 joined
+user17 joined
+user18 joined
+user19 joined
+user20 joined
+user21 joined
+user22 joined
+user23 joined
+user24 joined
+user25 joined
+user26 joined
+user27 joined
+user28 joined
+user29 joined
+user30 joined
+user31 joined
+user32 joined
+user33 joined
+user34 joined
+user35 joined
+user36 joined
+user37 joined
+user38 joined
+user39 joined
+user40 joined
+user41 joined
+user42 joined
+user43 joined
+user44 joined
+user45 joined
+user46 joined
+user47 joined
+user48 joined
+user49 joined
+user50 joined
+user51 joined
+user52 joined
+user53 joined
+user54 joined
+user55 joined
+user56 joined
+user57 joined
+user58 joined
+user59 joined
+user60 joined
+user61 joined
+user62 joined
+user63 joined
+user64 joined
+user65 joined

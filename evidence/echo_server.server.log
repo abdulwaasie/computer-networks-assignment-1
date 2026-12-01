@@ -1,0 +1,5 @@
+Echo server on port 5000
+Client 127.0.0.1:38110 connected
+Client disconnected
+Client 127.0.0.1:38112 connected
+Client disconnected

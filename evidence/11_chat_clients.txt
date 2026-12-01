@@ -1,0 +1,19 @@
+Actual compiled client A (Anna)
+Welcome user4! /nick NAME, /who, /quit
+user4 joined
+user5 joined
+user4 is now Anna
+user5 is now Omar
+Omar left
+Goodbye
+Disconnected
+
+Actual compiled client B (Omar)
+Welcome user5! /nick NAME, /who, /quit
+user5 joined
+user4 is now Anna
+user5 is now Omar
+Anna: Hello from the C++ client
+Users: Anna Omar
+Goodbye
+Disconnected
